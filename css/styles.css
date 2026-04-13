@@ -1,0 +1,139 @@
+:root {
+    --bg: #f8fafc;
+    --sidebar: #111827;
+    --user: linear-gradient(135deg, #6366f1, #8b5cf6);
+    --ai: #f1f5f9;
+    --text: #1f2937;
+    --accent: #6366f1;
+}
+
+/* Base */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background: var(--sidebar);
+    color: white;
+    padding: 20px;
+}
+
+.sidebar button {
+    background: #374151;
+    border: none;
+    border-radius: 10px;
+}
+
+.sidebar p {
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.sidebar p:hover {
+    background: #1f2937;
+}
+
+/* Chat area */
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background: white;
+    font-weight: 600;
+}
+
+/* Messages */
+.message {
+    margin-bottom: 12px;
+    padding: 14px;
+    border-radius: 16px;
+    max-width: 65%;
+    animation: fadeIn 0.25s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.user {
+    background: var(--user);
+    color: white;
+    margin-left: auto;
+}
+
+.ai {
+    background: var(--ai);
+}
+
+/* Input */
+.input-area {
+    background: white;
+}
+
+textarea {
+    border-radius: 12px !important;
+    border: 1px solid #e5e7eb;
+}
+
+textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(99,102,241,0.2);
+}
+
+/* Button */
+#sendBtn {
+    background: var(--accent);
+    border-radius: 12px;
+}
+
+/* Suggestions */
+.suggestion {
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.suggestion:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Typing */
+.dot {
+    height: 8px;
+    width: 8px;
+    background: #6366f1;
+    border-radius: 50%;
+    display: inline-block;
+    animation: bounce 1.2s infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1;}
+}
+
+@keyframes bounce {
+    0%,80%,100% { transform: scale(0); }
+    40% { transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .message {
+        max-width: 90%;
+    }
+}

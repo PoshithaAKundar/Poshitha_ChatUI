@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat UI</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container d-flex">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar d-flex flex-column">
+
+        <!-- New Chat Button -->
+        <button class="btn text-white mb-3">
+            <i class="fas fa-plus"></i> New Chat
+        </button>
+
+        <!-- Chat History -->
+        <div class="chat-history flex-grow-1">
+            <p>💬 Previous Chat 1</p>
+            <p>💬 Previous Chat 2</p>
+            <p>💬 Previous Chat 3</p>
+        </div>
+
+        <!-- Profile -->
+        <div class="profile mt-auto">
+            <p>👤 Your Name</p>
+        </div>
+
+    </aside>
+
+    <!-- ================= MAIN CHAT ================= -->
+    <main class="chat-main d-flex flex-column">
+
+        <!-- Header -->
+        <header class="p-3 border-bottom d-flex justify-content-between align-items-center">
+            <h5 class="m-0">✨ Nova Chat</h5>
+
+            <!-- Mobile Menu Button -->
+            <button class="btn d-md-none" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- ============ WELCOME SCREEN ============ -->
+        <section class="welcome-screen text-center p-4">
+
+            <h2 class="mb-3">Welcome 👋</h2>
+            <p class="text-muted">How can I help you today?</p>
+
+            <div class="row mt-4 g-3">
+
+                <div class="col-md-3">
+                    <div class="suggestion card">
+                        <p>🧠 Explain a complex topic in simple terms</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="suggestion card">
+                        <p>😂 Tell me a clever joke</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="suggestion card">
+                        <p>📚 Give me effective study techniques</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="suggestion card">
+                        <p>🚀 Help me stay motivated and productive</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ============ CHAT BOX ============ -->
+        <section id="chat-box" class="flex-grow-1 p-3 overflow-auto"></section>
+
+        <!-- ============ TYPING INDICATOR ============ -->
+        <div id="typing" class="px-3 d-none">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <!-- ============ INPUT AREA ============ -->
+        <div class="input-area p-3 border-top">
+
+            <div class="d-flex align-items-center gap-2">
+
+                <!-- Textarea -->
+                <textarea id="messageInput" class="form-control" rows="1"
+                    placeholder="Type your message..."></textarea>
+
+                <!-- Send Button -->
+                <button id="sendBtn" class="btn text-white" disabled>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+
+            </div>
+
+            <!-- Footer -->
+            <small class="text-muted mt-2 d-block text-center">
+                AI can make mistakes. Verify important information.
+            </small>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- JS -->
+<script src="js/chat.js"></script>
+
+</body>
+</html>
