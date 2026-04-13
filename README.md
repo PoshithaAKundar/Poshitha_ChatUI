@@ -44,7 +44,8 @@ Poshitha_ChatUI/
 ├── js/
 │ └── chat.js
 ├── screenshots/
-│ ├── desktop.png
+│ ├── desktop1.png
+│ ├── desktop2.png
 │ └── mobile.png
 └── README.md
 
